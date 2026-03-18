@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.py[cod]
+Doc/
+.venv/
+env/
+.env
+# data/*.json (Comentado para que SÍ suba tu dataset inicial)
